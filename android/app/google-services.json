@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632675372233",
+    "project_id": "deliveryboy-fd3b1",
+    "storage_bucket": "deliveryboy-fd3b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632675372233:android:3c9c4ce91b1ef75cc3d118",
+        "android_client_info": {
+          "package_name": "com.example.deliveryboyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdtfebA-MsFBj5eeH1jt0Hryi_pestaaU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
